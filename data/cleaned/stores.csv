@@ -1,0 +1,6 @@
+store_id,store_name,region,city,store_type
+S001,Store 001,North,North City,Retail
+S002,Store 002,South,South City,Retail
+S003,Store 003,South,South City,Retail
+S004,Store 004,South,South City,Retail
+S005,Store 005,West,West City,Retail

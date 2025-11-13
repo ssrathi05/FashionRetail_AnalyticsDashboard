@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,brand,price,color,seasonality,created_at
+P0001,Product 0001,Groceries,General,Brand_01,33.5,Unknown,Autumn,2025-11-13
+P0002,Product 0002,Toys,General,Brand_02,63.01,Unknown,Autumn,2025-11-13
+P0003,Product 0003,Toys,General,Brand_03,27.99,Unknown,Summer,2025-11-13
+P0004,Product 0004,Toys,General,Brand_04,32.72,Unknown,Autumn,2025-11-13
+P0005,Product 0005,Electronics,General,Brand_05,73.64,Unknown,Summer,2025-11-13
+P0006,Product 0006,Groceries,General,Brand_06,76.83,Unknown,Winter,2025-11-13
+P0007,Product 0007,Furniture,General,Brand_07,34.16,Unknown,Winter,2025-11-13
+P0008,Product 0008,Clothing,General,Brand_08,97.99,Unknown,Spring,2025-11-13
+P0009,Product 0009,Electronics,General,Brand_09,20.74,Unknown,Autumn,2025-11-13
+P0010,Product 0010,Toys,General,Brand_10,59.99,Unknown,Winter,2025-11-13
+P0011,Product 0011,Furniture,General,Brand_11,58.53,Unknown,Spring,2025-11-13
+P0012,Product 0012,Clothing,General,Brand_12,58.25,Unknown,Spring,2025-11-13
+P0013,Product 0013,Toys,General,Brand_13,43.6,Unknown,Spring,2025-11-13
+P0014,Product 0014,Clothing,General,Brand_14,78.11,Unknown,Spring,2025-11-13
+P0015,Product 0015,Clothing,General,Brand_15,92.99,Unknown,Winter,2025-11-13
+P0016,Product 0016,Electronics,General,Brand_16,21.9,Unknown,Autumn,2025-11-13
+P0017,Product 0017,Toys,General,Brand_17,21.07,Unknown,Winter,2025-11-13
+P0018,Product 0018,Clothing,General,Brand_18,19.57,Unknown,Autumn,2025-11-13
+P0019,Product 0019,Clothing,General,Brand_19,73.28,Unknown,Winter,2025-11-13
+P0020,Product 0020,Toys,General,Brand_20,30.24,Unknown,Spring,2025-11-13
